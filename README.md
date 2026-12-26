@@ -21,7 +21,6 @@ I enjoy turning simple ideas into clean, working products that anyone can open a
 | 🏃 **Metro Rush Runner** | A 3-lane endless runner game — dodge trains, jump barriers, collect coins | [Play Game](https://muzakkirbasha7.github.io/metro-rush-runner/) | [Repository](https://github.com/muzakkirbasha7/metro-rush-runner) |
 | 🚀 **Space Defender** | A fast space shooter with levels, lives, particles, and a best score | [Play Game](https://muzakkirbasha7.github.io/space-defender-game/) | [Repository](https://github.com/muzakkirbasha7/space-defender-game) |
 | 🧮 **Basic Calculator** | A clean calculator with keyboard support and everyday operations | [Open App](https://muzakkirbasha7.github.io/basic-calculator/) | [Repository](https://github.com/muzakkirbasha7/basic-calculator) |
-
 | 🍅 **Pomodoro Timer** | Focus timer with break modes and saved session stats | [Open App](https://muzakkirbasha7.github.io/pomodoro-timer/) | [Repository](https://github.com/muzakkirbasha7/pomodoro-timer) |
 | ✅ **To-Do List** | Plan your day with filters, tasks saved in the browser | [Open App](https://muzakkirbasha7.github.io/todo-list/) | [Repository](https://github.com/muzakkirbasha7/todo-list) |
 | 🔐 **Password Generator** | Strong random passwords generated on your device | [Open App](https://muzakkirbasha7.github.io/password-generator/) | [Repository](https://github.com/muzakkirbasha7/password-generator) |
@@ -31,7 +30,6 @@ I enjoy turning simple ideas into clean, working products that anyone can open a
 | 🌤️ **Weather App** | Live weather for any city worldwide | [Open App](https://muzakkirbasha7.github.io/weather-app/) | [Repository](https://github.com/muzakkirbasha7/weather-app) |
 | 💱 **Currency Converter** | Live exchange rates for major currencies | [Open App](https://muzakkirbasha7.github.io/currency-converter/) | [Repository](https://github.com/muzakkirbasha7/currency-converter) |
 | ✍️ **Markdown Editor** | Write markdown with live preview and download | [Open App](https://muzakkirbasha7.github.io/markdown-editor/) | [Repository](https://github.com/muzakkirbasha7/markdown-editor) |
-
 | 📋 **Online Clipboard** | Copy and paste text, images or files between devices with a 6-digit code | [Open App](https://muzakkirbasha7.github.io/online-clipboard/) | [Repository](https://github.com/muzakkirbasha7/online-clipboard) |
 
 > Every project above runs directly in the browser and works well on mobile.
