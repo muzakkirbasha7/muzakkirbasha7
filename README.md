@@ -7,7 +7,6 @@
 I enjoy turning simple ideas into clean, working products that anyone can open and use instantly — no installation needed.
 
 [![GitHub followers](https://img.shields.io/github/followers/muzakkirbasha7?style=for-the-badge&logo=github&label=Followers)](https://github.com/muzakkirbasha7)
-[![YouTube](https://img.shields.io/badge/YouTube-FactBazi-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@FactBaziDaily)
 
 </div>
 
@@ -39,12 +38,6 @@ I enjoy turning simple ideas into clean, working products that anyone can open a
 - **Storage:** Browser localStorage for app data
 - **Deployment:** GitHub Pages
 - **Focus:** Simple interfaces, mobile-friendly design, fast loading
-
----
-
-## 🎬 Beyond Code
-
-I also run **[FactBazi](https://www.youtube.com/@FactBaziDaily)**, a YouTube Shorts channel with mind-blowing real-life stories and amazing facts in Hinglish.
 
 ---
 
