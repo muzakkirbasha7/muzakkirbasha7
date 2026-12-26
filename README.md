@@ -22,6 +22,16 @@ I enjoy turning simple ideas into clean, working products that anyone can open a
 | 🚀 **Space Defender** | A fast space shooter with levels, lives, particles, and a best score | [Play Game](https://muzakkirbasha7.github.io/space-defender-game/) | [Repository](https://github.com/muzakkirbasha7/space-defender-game) |
 | 🧮 **Basic Calculator** | A clean calculator with keyboard support and everyday operations | [Open App](https://muzakkirbasha7.github.io/basic-calculator/) | [Repository](https://github.com/muzakkirbasha7/basic-calculator) |
 
+| 🍅 **Pomodoro Timer** | Focus timer with break modes and saved session stats | [Open App](https://muzakkirbasha7.github.io/pomodoro-timer/) | [Repository](https://github.com/muzakkirbasha7/pomodoro-timer) |
+| ✅ **To-Do List** | Plan your day with filters, tasks saved in the browser | [Open App](https://muzakkirbasha7.github.io/todo-list/) | [Repository](https://github.com/muzakkirbasha7/todo-list) |
+| 🔐 **Password Generator** | Strong random passwords generated on your device | [Open App](https://muzakkirbasha7.github.io/password-generator/) | [Repository](https://github.com/muzakkirbasha7/password-generator) |
+| 📝 **Notes App** | Quick notes with search and automatic saving | [Open App](https://muzakkirbasha7.github.io/notes-app/) | [Repository](https://github.com/muzakkirbasha7/notes-app) |
+| 🔥 **Habit Tracker** | Track daily habits and build streaks | [Open App](https://muzakkirbasha7.github.io/habit-tracker/) | [Repository](https://github.com/muzakkirbasha7/habit-tracker) |
+| 🔄 **Unit Converter** | Length, weight, temperature, speed and data | [Open App](https://muzakkirbasha7.github.io/unit-converter/) | [Repository](https://github.com/muzakkirbasha7/unit-converter) |
+| 🌤️ **Weather App** | Live weather for any city worldwide | [Open App](https://muzakkirbasha7.github.io/weather-app/) | [Repository](https://github.com/muzakkirbasha7/weather-app) |
+| 💱 **Currency Converter** | Live exchange rates for major currencies | [Open App](https://muzakkirbasha7.github.io/currency-converter/) | [Repository](https://github.com/muzakkirbasha7/currency-converter) |
+| ✍️ **Markdown Editor** | Write markdown with live preview and download | [Open App](https://muzakkirbasha7.github.io/markdown-editor/) | [Repository](https://github.com/muzakkirbasha7/markdown-editor) |
+
 > Every project above runs directly in the browser and works well on mobile.
 
 ---
