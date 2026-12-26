@@ -31,6 +31,7 @@ I enjoy turning simple ideas into clean, working products that anyone can open a
 | 💱 **Currency Converter** | Live exchange rates for major currencies | [Open App](https://muzakkirbasha7.github.io/currency-converter/) | [Repository](https://github.com/muzakkirbasha7/currency-converter) |
 | ✍️ **Markdown Editor** | Write markdown with live preview and download | [Open App](https://muzakkirbasha7.github.io/markdown-editor/) | [Repository](https://github.com/muzakkirbasha7/markdown-editor) |
 | 📋 **Online Clipboard** | Copy and paste text, images or files between devices with a 6-digit code | [Open App](https://muzakkirbasha7.github.io/online-clipboard/) | [Repository](https://github.com/muzakkirbasha7/online-clipboard) |
+| ⌨️ **Typing Speed Test** | Measure your typing speed and accuracy in 30 seconds | [Open App](https://muzakkirbasha7.github.io/typing-speed-test/) | [Repository](https://github.com/muzakkirbasha7/typing-speed-test) |
 
 > Every project above runs directly in the browser and works well on mobile.
 
